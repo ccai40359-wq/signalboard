@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SignalBoard</title>
+  <style>
+    :root{color-scheme:dark;background:#0b1020;color:#e5e7eb;font-family:Inter,system-ui,sans-serif}
+    body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#111833,#0b1020 55%)}
+    .wrap{max-width:1040px;margin:0 auto;padding:32px 20px 48px}
+    .hero{display:flex;justify-content:space-between;gap:20px;align-items:end;flex-wrap:wrap;margin-bottom:24px}
+    h1{font-size:40px;line-height:1.05;margin:0}
+    .sub{color:#94a3b8;max-width:700px}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+    .card{grid-column:span 12;background:rgba(15,23,42,.85);border:1px solid rgba(148,163,184,.16);border-radius:18px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+    .card h2,.card h3{margin:0 0 10px}
+    .pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#1d4ed8;color:white;font-size:12px;margin-right:8px}
+    .muted{color:#94a3b8}
+    .two{grid-column:span 6}
+    .three{grid-column:span 4}
+    ul{margin:0;padding-left:20px}
+    a{color:#93c5fd}
+    @media (max-width:900px){.two,.three{grid-column:span 12}.hero{align-items:start}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <span class="pill">Tech + Stocks Signals</span>
+        <h1>SignalBoard</h1>
+        <p class="sub">A tiny open-source board that turns daily social signals into launch ideas. It highlights recurring pain points, links to sources, and keeps the output small enough to ship in a day.</p>
+      </div>
+      <div class="muted">Updated for daily research workflow</div>
+    </div>
+
+    <div class="grid">
+      <section class="card two">
+        <h2>Why this exists</h2>
+        <ul>
+          <li>Use the strongest recurring tech + market posts as product inspiration.</li>
+          <li>Prefer tangible open-source utilities over generic summaries.</li>
+          <li>Make it easy to verify, publish, and announce in one pass.</li>
+        </ul>
+      </section>
+      <section class="card two">
+        <h2>What it shows</h2>
+        <ul>
+          <li>Source account</li>
+          <li>Signal type</li>
+          <li>Observed pain point</li>
+          <li>Suggested project angle</li>
+        </ul>
+      </section>
+      <section class="card three">
+        <h3>Built for</h3>
+        <p class="muted">Daily research runs, quick reviews, and GitHub Pages publishing.</p>
+      </section>
+      <section class="card three">
+        <h3>Demo status</h3>
+        <p class="muted">Static HTML demo, no build step required.</p>
+      </section>
+      <section class="card three">
+        <h3>Next step</h3>
+        <p class="muted">Wire the daily feed ingestion into this board.</p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
